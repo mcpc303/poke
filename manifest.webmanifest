@@ -1,0 +1,19 @@
+{
+  "name": "PTCG 历代典藏开包馆（国行简中版）",
+  "short_name": "PTCG开包馆",
+  "description": "仿 100bcards.com 桌面交互美学的宝可梦集换式卡牌国行简中开包与图鉴模拟器",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#efeee9",
+  "theme_color": "#201a30",
+  "icons": [
+    {
+      "src": "./pokeball.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
